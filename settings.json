@@ -1,0 +1,15 @@
+{
+  "clips_folder": "H:\\CLIPS",
+  "channel": "OhPorty",
+  "twitch_client_id": "yq5z9x6scttyvcckjnmr5385566izh",
+  "ffmpeg": "",
+  "max_clips": 12,
+  "min_seconds": 15,
+  "max_seconds": 60,
+  "layout": "Stream: facecam over gameplay (vertical)",
+  "ai_provider": "openai",
+  "ai_urls": {
+    "openai": "http://192.168.1.125:11435/v1"
+  },
+  "ai_models": {}
+}

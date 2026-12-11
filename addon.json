@@ -1,0 +1,9 @@
+{
+  "id": "stream_clipper",
+  "name": "Stream Clipper",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "Turns a Twitch VOD into wide clips and vertical Shorts: finds highlights from chat, loudness, viewer clips and the transcript, cuts them and edits them vertically with captions.",
+  "run": ["python", "main.py"],
+  "permissions": {"network": true, "filesystem": true, "ai": true}
+}
